@@ -1,1 +1,0 @@
-[Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
