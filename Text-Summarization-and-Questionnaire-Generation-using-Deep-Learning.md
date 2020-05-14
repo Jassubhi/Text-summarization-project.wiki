@@ -40,6 +40,8 @@ Our web application takes the word document uploaded by users and automatically 
 ### Technical Paper:
 [Technical Paper](https://drive.google.com/open?id=1IZ7OqHBhjLd4zJOK5f_wH1jwp4xa5A_f)
 
+### Idea Proposal:
+[Idea proposal](https://drive.google.com/open?id=1mobe5SWMoCEjSKqfmxD00YDBGKqmfhx9)
 
 ### Requirement doc:
 [Requirement file](https://drive.google.com/open?id=1FiO0-VZyh84mOZtZ9UONE2_bDjIgiY2j)
