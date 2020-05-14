@@ -10,7 +10,7 @@ Welcome to the text_summarization wiki!
 * Helee Rana: hr28113n@pace.edu (Backend developer)
 
 ### Project Description:
-Our web application summarizes the word document uploaded by users and automatically generated questions and answers to the particular selected topic.
+Our web application takes the word document uploaded by users and automatically generated questions and answers to the particular selected topic. If the generated answer is too long it will summarize the answer.
 
 ### Technologies Used:
 * Bootstrap (front-end)
