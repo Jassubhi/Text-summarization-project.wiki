@@ -1,5 +1,7 @@
 Welcome to the text_summarization wiki!
 
+![team (2)](https://user-images.githubusercontent.com/39084358/81895334-fb6f9300-957f-11ea-81e4-cfb9432283c1.jpg)
+
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
 * Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
