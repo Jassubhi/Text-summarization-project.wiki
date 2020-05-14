@@ -7,7 +7,7 @@ Welcome to the text_summarization wiki!
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
 * Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
 * Rhea Rai: rhea.p.rai@pace.edu (Backend developer)
-* Karandeep Singh Multani: km74230n@pace.edu (Documentation)
+* Karandeep Singh Multani: km74230n@pace.edu (Research and analysis)
 * Helee Rana: hr28113n@pace.edu (Backend developer)
 
 ### Project Description:
