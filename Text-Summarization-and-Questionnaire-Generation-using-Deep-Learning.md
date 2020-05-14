@@ -55,6 +55,9 @@ Our web application takes the word document uploaded by users and automatically 
 ### Acceptance criteria:
 [Acceptance criteria](https://drive.google.com/open?id=1pRFpndgzLRnkxGrLiEybrl2bvdXsAxOtfl4BgTc9Gfc)
 
+### Architecture Diagram:
+[Diagram](https://drive.google.com/open?id=1NKj6cNljeNLRRAksP5WjM8AKRJ9gl3Zw)
+
 ### User manual:
 [User manual](https://drive.google.com/open?id=1beriwmMQkb5hlmNMwxk_lHfV1JBe8sv5)
 
