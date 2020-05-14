@@ -12,6 +12,11 @@ Welcome to the text_summarization wiki!
 ### Project Description:
 Our web application takes the word document uploaded by users and automatically generated questions and answers to the particular selected topic. If the generated answer is too long it will summarize the answer.
 
+### Poster:
+
+![676ffe70-0d89-40de-81f1-9307b8edd958](https://user-images.githubusercontent.com/39084358/81964985-669f8080-95e5-11ea-80ba-ed32c43a8860.jpg)
+
+
 ### Technologies Used:
 * Bootstrap (front-end)
 * Python (middleware business logic)
