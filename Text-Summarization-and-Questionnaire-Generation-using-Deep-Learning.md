@@ -25,7 +25,9 @@ Our web application takes the word document uploaded by users and automatically 
 * Anaconda Navigator (Jupyter NoteBook)
 * NLTK (NLP Library)
 * PyPDF2 (pdf to text)
-* Pdfminer (pdf to text)
+* Gensim (NLP toolkit)
+* Textract (OCR)
+* gTTS (Google text to speech)
 
 ### Presentation
 [Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
