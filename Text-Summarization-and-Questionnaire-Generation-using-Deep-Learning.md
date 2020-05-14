@@ -28,6 +28,7 @@ Our web application summarizes the word document uploaded by users and automatic
 [Presentation 2](https://docs.google.com/presentation/d/1OkpKn9t5dm7Py9GN9EX_gc_8ewL7yCCWbxTw3Fsz-wo/edit#slide=id.g7134ff695d_0_104)
 
 ### Source Code:
+[Github code link](https://github.com/Jassubhi/text-summarization-project)
 
 ### Communication:
 * Gmail
