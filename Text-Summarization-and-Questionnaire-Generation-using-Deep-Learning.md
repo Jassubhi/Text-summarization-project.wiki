@@ -1,6 +1,7 @@
 Welcome to the text_summarization wiki!
 
-![team (2)](https://user-images.githubusercontent.com/39084358/81895334-fb6f9300-957f-11ea-81e4-cfb9432283c1.jpg)
+![WhatsApp Image 2020-05-14 at 2 05 09 PM](https://user-images.githubusercontent.com/39084358/81969933-b2095d00-95ec-11ea-9d41-eeac19ec6bc1.jpeg)
+
 
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
