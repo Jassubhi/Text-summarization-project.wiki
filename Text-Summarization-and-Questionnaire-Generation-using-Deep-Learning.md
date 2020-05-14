@@ -35,12 +35,20 @@ Our web application takes the word document uploaded by users and automatically 
 
 [Presentation 2](https://docs.google.com/presentation/d/1OkpKn9t5dm7Py9GN9EX_gc_8ewL7yCCWbxTw3Fsz-wo/edit#slide=id.g7134ff695d_0_104)
 
+[Presentation 3](https://docs.google.com/presentation/d/1LaxdeIDm_3PJnNDwjRrE_9cjmwY8O29ocCBzeVEDEG8/edit#slide=id.p20)
+
+### Technical Paper:
+[Technical Paper](https://drive.google.com/open?id=1IZ7OqHBhjLd4zJOK5f_wH1jwp4xa5A_f)
+
 
 ### Requirement doc:
 [Requirement file](https://drive.google.com/open?id=1FiO0-VZyh84mOZtZ9UONE2_bDjIgiY2j)
 
 ### Source Code:
 [Github code link](https://github.com/Jassubhi/text-summarization-project)
+
+### Demo Video:
+[Video](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
 
 ### User manual:
 [User manual](https://drive.google.com/open?id=1beriwmMQkb5hlmNMwxk_lHfV1JBe8sv5)
