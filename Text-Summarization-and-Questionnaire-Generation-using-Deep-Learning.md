@@ -15,7 +15,7 @@ Our web application takes the word document uploaded by users and automatically 
 
 ### Poster:
 
-![676ffe70-0d89-40de-81f1-9307b8edd958](https://user-images.githubusercontent.com/39084358/81964985-669f8080-95e5-11ea-80ba-ed32c43a8860.jpg)
+![Final Poster Group 7](https://user-images.githubusercontent.com/39084358/81976698-f26dd880-95f6-11ea-9048-16dbe7ab364a.jpg)
 
 
 ### Technologies Used:
