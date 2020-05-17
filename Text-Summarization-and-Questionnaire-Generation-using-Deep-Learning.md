@@ -43,7 +43,7 @@ Our web application takes the word document uploaded by users and automatically 
 ### Idea Proposal:
 [Idea proposal](https://drive.google.com/open?id=1mobe5SWMoCEjSKqfmxD00YDBGKqmfhx9)
 
-### Requirement doc:
+### Project Requirements:
 [Requirement file](https://drive.google.com/open?id=1FiO0-VZyh84mOZtZ9UONE2_bDjIgiY2j)
 
 ### Source Code:
