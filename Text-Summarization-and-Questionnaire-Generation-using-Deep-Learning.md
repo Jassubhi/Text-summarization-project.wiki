@@ -58,8 +58,11 @@ Our web application takes the word document uploaded by users and automatically 
 ### Architecture Diagram:
 [Diagram](https://drive.google.com/open?id=1NKj6cNljeNLRRAksP5WjM8AKRJ9gl3Zw)
 
+### Deployment Instruction:
+[Project build/Deployment Instruction](https://drive.google.com/open?id=1J3eRckl8eA1_z2p6aAprELGfSULmpXk7)
+
 ### User manual:
-[User manual](https://drive.google.com/open?id=1beriwmMQkb5hlmNMwxk_lHfV1JBe8sv5)
+[User Manual](https://drive.google.com/open?id=1O1xyputT0-D_d96T67vCMp972yjlAllK)
 
 ### Retrospective:
 [Retrospective](https://drive.google.com/open?id=1M2dNOwUGgde6lzVYkdOcziJGfe7JJO85)
