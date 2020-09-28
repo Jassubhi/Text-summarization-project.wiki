@@ -37,6 +37,12 @@ Our web application takes the word document uploaded by users and automatically 
 
 [Presentation 3](https://docs.google.com/presentation/d/1LaxdeIDm_3PJnNDwjRrE_9cjmwY8O29ocCBzeVEDEG8/edit#slide=id.p20)
 
+### Presentation(Part 2):
+
+[Presentation 1](https://docs.google.com/presentation/d/1F7UR7UVYCIJCFizFYXsGRr09BhtGTm4t9G2PUhWjlsg/edit?ts=5f6e6b5b#slide=id.g537c047d5c_1_0)
+
+
+
 ### Technical Paper:
 [Technical Paper](https://drive.google.com/open?id=1IZ7OqHBhjLd4zJOK5f_wH1jwp4xa5A_f)
 
@@ -78,6 +84,10 @@ Our web application takes the word document uploaded by users and automatically 
 
 ### Class Presentation Video:
 [Class presentation](https://drive.google.com/open?id=1yZUmBE3wKNwLf6_jZdNAikKMxAujo04U)
+
+
+### Class Presentation Video(Part 2):
+[Class presentation 1](https://drive.google.com/file/d/17HBUtN-zIs7PUghYMxAtzgqhJa2rjJLp/view?usp=sharing)
 
 ### Communication:
 * Gmail
