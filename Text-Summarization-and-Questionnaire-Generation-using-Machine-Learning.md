@@ -40,8 +40,9 @@ Our web application takes the word document uploaded by users and automatically 
 ### Presentation(CS 692):
 
 [Presentation 1](https://docs.google.com/presentation/d/1F7UR7UVYCIJCFizFYXsGRr09BhtGTm4t9G2PUhWjlsg/edit?ts=5f6e6b5b#slide=id.g537c047d5c_1_0)
+[Presentation 2](https://docs.google.com/presentation/d/1nIzBMo7-l53mQxFUz7lualtRQHRDOSTgy-_z9nwRKNk/edit#slide=id.gac89a2a666_1_0)
 
-
+[Presentation 3](https://docs.google.com/presentation/d/1bRtUvCRq1OvhynD-nOMuUbpwahSXCxj6fhhMTOE4kZw/edit#slide=id.gac44dd1c2b_0_0)
 
 
 ### Technical Paper:
