@@ -5,13 +5,13 @@ Welcome to the text_summarization wiki!
 
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
-* Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
+* Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer and Database administrative)
 * Rhea Rai: rhea.p.rai@pace.edu (Backend developer)
 * Karandeep Singh Multani: km74230n@pace.edu (Research and analysis)
 * Helee Rana: hr28113n@pace.edu (Backend developer)
 
 ### Project Description:
-Our web application takes the word document uploaded by users and automatically generated questions and answers to the particular selected topic. If the generated answer is too long it will summarize the answer.
+Our web application takes the word document uploaded by users and automatically generated questions and answers to the particular selected topic. If the generated answer is too long it will summarize the answer. It also provides other functionality like storing the documents of users for future use and Voice assistant help for Google or Wikipedia search and finding and opening PDF. Also, help the user with finding the difficult word meaning by using Dictionary.
 
 ### Poster:
 
@@ -22,24 +22,25 @@ Our web application takes the word document uploaded by users and automatically 
 * Bootstrap (front-end)
 * Python (middleware business logic)
 * Django (python MVC framework)
-* sqlite3 (database)
-* Anaconda Navigator (Jupyter NoteBook)
+* PostgresSQL (database)
+* Heroku (cloud platform hosting the database)
 * NLTK (NLP Library)
 * PyPDF2 (pdf to text)
 * Gensim (NLP toolkit)
 * Textract (OCR)
 * gTTS (Google text to speech)
 
-### Presentation:
+### Presentation(CS 691):
 [Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
 
 [Presentation 2](https://docs.google.com/presentation/d/1OkpKn9t5dm7Py9GN9EX_gc_8ewL7yCCWbxTw3Fsz-wo/edit#slide=id.g7134ff695d_0_104)
 
 [Presentation 3](https://docs.google.com/presentation/d/1LaxdeIDm_3PJnNDwjRrE_9cjmwY8O29ocCBzeVEDEG8/edit#slide=id.p20)
 
-### Presentation(Part 2):
+### Presentation(CS 692):
 
 [Presentation 1](https://docs.google.com/presentation/d/1F7UR7UVYCIJCFizFYXsGRr09BhtGTm4t9G2PUhWjlsg/edit?ts=5f6e6b5b#slide=id.g537c047d5c_1_0)
+
 
 
 
@@ -55,7 +56,7 @@ Our web application takes the word document uploaded by users and automatically 
 ### Source Code:
 [Github code link](https://github.com/Jassubhi/text-summarization-project)
 
-### Demo Video:
+### Demo Video:(CS 691)
 [Video](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
 
 ### Acceptance criteria:
