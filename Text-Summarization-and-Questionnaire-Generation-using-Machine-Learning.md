@@ -85,12 +85,16 @@ Our web application takes the word document uploaded by users and automatically 
 ### Product Backlog:
 [Product Backlog](https://drive.google.com/open?id=1J-qmcVeCiCP49hElFe6DSdTGJ8DpsDsOc2dj6sujOms)
 
-### Class Presentation Video:
+### Class Presentation Video(CS 691):
 [Class presentation](https://drive.google.com/open?id=1yZUmBE3wKNwLf6_jZdNAikKMxAujo04U)
 
 
-### Class Presentation Video(Part 2):
+### Class Presentation Video(CS 692):
 [Class presentation 1](https://drive.google.com/file/d/17HBUtN-zIs7PUghYMxAtzgqhJa2rjJLp/view?usp=sharing)
+
+[Class Presentation 2](https://www.youtube.com/watch?v=KUl_17yGOe8&feature=youtu.be)
+
+[Class Presentation 3](https://www.youtube.com/watch?v=4pkwB46aaIw&feature=youtu.be)
 
 ### Communication:
 * Gmail
