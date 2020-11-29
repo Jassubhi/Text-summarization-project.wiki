@@ -24,11 +24,12 @@ Our web application takes the word document uploaded by users and automatically 
 * Django (python MVC framework)
 * PostgresSQL (database)
 * Heroku (cloud platform hosting the database)
-* NLTK (NLP Library)
+* NLTK (NLP Toolkit)
 * PyPDF2 (pdf to text)
-* Gensim (NLP toolkit)
+* Gensim (NLP Library)
 * Textract (OCR)
 * gTTS (Google text to speech)
+* difflib (compare word)
 
 ### Presentation(CS 691):
 [Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
