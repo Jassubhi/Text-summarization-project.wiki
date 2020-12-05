@@ -63,6 +63,8 @@ Our web application takes the word document uploaded by users and automatically 
 ### Demo Video:(CS 691)
 [Video](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
 
+[Demo Video (CS 692)](https://www.youtube.com/watch?v=x2vqAKwfLoA&feature=youtu.be)
+
 ### Acceptance criteria:
 [Acceptance criteria](https://drive.google.com/file/d/1dazY8crzeYd2gU0wixetHo3XauR1nreh/view?usp=sharing)
 
