@@ -52,10 +52,10 @@ Our web application takes the word document uploaded by users and automatically 
 [Technical Paper](https://drive.google.com/open?id=1IZ7OqHBhjLd4zJOK5f_wH1jwp4xa5A_f)
 
 ### Idea Proposal:
-[Idea proposal](https://drive.google.com/open?id=1mobe5SWMoCEjSKqfmxD00YDBGKqmfhx9)
+[Idea proposal](https://drive.google.com/file/d/1KGsmICzLiDZkci7sGz2RMke5xOG-_Gdq/view?usp=sharing)
 
 ### Project Requirements:
-[Requirement file](https://drive.google.com/open?id=1FiO0-VZyh84mOZtZ9UONE2_bDjIgiY2j)
+[Requirement file](https://drive.google.com/file/d/1DZOEowUulwF7YlrntAuU-3o_ap3WrztO/view?usp=sharing)
 
 ### Source Code:
 [Github code link](https://github.com/Jassubhi/text-summarization-project)
@@ -67,10 +67,10 @@ Our web application takes the word document uploaded by users and automatically 
 [Acceptance criteria](https://drive.google.com/file/d/1dazY8crzeYd2gU0wixetHo3XauR1nreh/view?usp=sharing)
 
 ### Design Document
-[Design Document](https://drive.google.com/open?id=1R1dbJj2U3MWvRzGEFUdIyunib3GxjGoP)
+[Design Document](https://drive.google.com/file/d/18Hk8shn0q8BWc_exBi4XGZHBm7fcFZpg/view?usp=sharing)
 
 ### Architecture Diagram:
-[Diagram](https://drive.google.com/open?id=1NKj6cNljeNLRRAksP5WjM8AKRJ9gl3Zw)
+[Diagram](https://drive.google.com/file/d/1v5lE4GSjsyZW79q9UmDGvsIysib81HUH/view?usp=sharing)
 
 ### Deployment Instruction:
 [Project build/Deployment Instruction](https://drive.google.com/file/d/1Eh0ehKYRP2fCCqvKlpAKGoIXZVswjPf5/view?usp=sharing)
