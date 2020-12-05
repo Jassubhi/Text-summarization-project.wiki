@@ -1,5 +1,6 @@
 Welcome to the text_summarization wiki!
 
+![WhatsApp Image 2020-12-05 at 12 23 41 AM](https://user-images.githubusercontent.com/39084358/101234794-643f6980-3690-11eb-9d90-0e5044861dc5.jpeg)
 
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
