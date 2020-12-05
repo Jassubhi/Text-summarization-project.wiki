@@ -11,10 +11,6 @@ Welcome to the text_summarization wiki!
 ### Project Description:
 Our web application takes the word document uploaded by users and automatically generated questions and answers to the particular selected topic. If the generated answer is too long it will summarize the answer. It also provides other functionality like storing the documents of users for future use and Voice assistant help for Google or Wikipedia search and finding and opening PDF. Also, help the user with finding the difficult word meaning by using Dictionary.
 
-### Poster:
-
-![Final Poster Group 7](https://user-images.githubusercontent.com/39084358/81976698-f26dd880-95f6-11ea-9048-16dbe7ab364a.jpg)
-
 
 ### Technologies Used:
 * Bootstrap (front-end)
