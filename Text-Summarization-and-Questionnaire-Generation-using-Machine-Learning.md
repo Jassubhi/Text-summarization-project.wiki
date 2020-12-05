@@ -44,7 +44,7 @@ Our web application takes the word document uploaded by users and automatically 
 [Presentation 4](https://docs.google.com/presentation/d/15L25xRvMgjAtfE4M58jm-b5vM7dG60k77oIiY-EsQ-Y/edit?usp=sharing)
 
 ### Technical Paper:
-[Technical Paper](https://drive.google.com/open?id=1IZ7OqHBhjLd4zJOK5f_wH1jwp4xa5A_f)
+[Technical Paper](https://drive.google.com/file/d/1ZKXlam-GXR8-6Tl-bsnMSO7zFHdpnQHN/view?usp=sharing)
 
 ### Idea Proposal:
 [Idea proposal](https://drive.google.com/file/d/1KGsmICzLiDZkci7sGz2RMke5xOG-_Gdq/view?usp=sharing)
