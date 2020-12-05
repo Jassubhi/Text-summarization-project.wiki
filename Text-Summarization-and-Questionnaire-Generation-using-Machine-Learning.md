@@ -35,11 +35,11 @@ Our web application takes the word document uploaded by users and automatically 
 
 ### Presentation(CS 692):
 
-[Presentation 1](https://docs.google.com/presentation/d/1F7UR7UVYCIJCFizFYXsGRr09BhtGTm4t9G2PUhWjlsg/edit?ts=5f6e6b5b#slide=id.g537c047d5c_1_0)
+[Presentation 1](https://docs.google.com/presentation/d/1oZlcGqGG-quvwC8-efgPo9s2JzV-y7pssoJ6Yg0oARs/edit?usp=sharing)
 
-[Presentation 2](https://docs.google.com/presentation/d/1nIzBMo7-l53mQxFUz7lualtRQHRDOSTgy-_z9nwRKNk/edit#slide=id.gac89a2a666_1_0)
+[Presentation 2](https://docs.google.com/presentation/d/1vIV4dqd7xZVDVdEdvWD6Fc37AoHE7NXrjZPPouFe52o/edit?usp=sharing)
 
-[Presentation 3](https://docs.google.com/presentation/d/1bRtUvCRq1OvhynD-nOMuUbpwahSXCxj6fhhMTOE4kZw/edit#slide=id.gac44dd1c2b_0_0)
+[Presentation 3](https://docs.google.com/presentation/d/1yKdq1To58K3oxUFOy3QUYvJIAwkd_gfKSXuKsEDH-8I/edit?usp=sharing)
 
 [Presentation 4](https://docs.google.com/presentation/d/15L25xRvMgjAtfE4M58jm-b5vM7dG60k77oIiY-EsQ-Y/edit?usp=sharing)
 
