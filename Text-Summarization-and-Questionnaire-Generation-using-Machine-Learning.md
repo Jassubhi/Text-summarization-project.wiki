@@ -79,7 +79,7 @@ Our web application takes the word document uploaded by users and automatically 
 [Retrospective](https://drive.google.com/file/d/11Nw2PNWapo3_wwhkHTp6cWurqZ2GVBlW/view?usp=sharing)
 
 ### Sprint Backlog:
-[Sprint Backlog](https://drive.google.com/open?id=1ikfFzYViLrssocfVJ6ubZRoZEPjyS9ZF_Qc_VxCQH8Y)
+[Sprint Backlog](https://docs.google.com/spreadsheets/d/1ZT4drvPykQtrO-78njgWolXUW3KlcRMZ5_CKcKAm158/edit#gid=931117314)
 
 ### Product Backlog:
 [Product Backlog](https://docs.google.com/spreadsheets/d/1ZT4drvPykQtrO-78njgWolXUW3KlcRMZ5_CKcKAm158/edit#gid=931117314)
