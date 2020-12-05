@@ -82,7 +82,7 @@ Our web application takes the word document uploaded by users and automatically 
 [Sprint Backlog](https://docs.google.com/spreadsheets/d/1ZT4drvPykQtrO-78njgWolXUW3KlcRMZ5_CKcKAm158/edit#gid=931117314)
 
 ### Product Backlog:
-[Product Backlog](https://docs.google.com/spreadsheets/d/1ZT4drvPykQtrO-78njgWolXUW3KlcRMZ5_CKcKAm158/edit#gid=931117314)
+[Product Backlog](https://drive.google.com/file/d/1jB5uvabJ-q1effIdvcEpvxTGbxM3lken/view?usp=sharing)
 
 ### Class Presentation Video(CS 691):
 [Class presentation](https://drive.google.com/open?id=1yZUmBE3wKNwLf6_jZdNAikKMxAujo04U)
