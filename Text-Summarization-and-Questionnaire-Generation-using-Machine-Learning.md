@@ -64,7 +64,7 @@ Our web application takes the word document uploaded by users and automatically 
 [Video](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
 
 ### Acceptance criteria:
-[Acceptance criteria](https://drive.google.com/open?id=1pRFpndgzLRnkxGrLiEybrl2bvdXsAxOtfl4BgTc9Gfc)
+[Acceptance criteria](https://drive.google.com/file/d/1dazY8crzeYd2gU0wixetHo3XauR1nreh/view?usp=sharing)
 
 ### Design Document
 [Design Document](https://drive.google.com/open?id=1R1dbJj2U3MWvRzGEFUdIyunib3GxjGoP)
