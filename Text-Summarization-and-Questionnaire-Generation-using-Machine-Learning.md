@@ -1,7 +1,5 @@
 Welcome to the text_summarization wiki!
 
-![WhatsApp Image 2020-05-14 at 2 05 09 PM](https://user-images.githubusercontent.com/39084358/81969933-b2095d00-95ec-11ea-9d41-eeac19ec6bc1.jpeg)
-
 
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
@@ -60,8 +58,8 @@ Our web application takes the word document uploaded by users and automatically 
 ### Source Code:
 [Github code link](https://github.com/Jassubhi/text-summarization-project)
 
-### Demo Video:(CS 691)
-[Video](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
+### Demo Videos:
+[Demo Video (CS 691)](https://drive.google.com/open?id=1YTJtUnAev62KEz3DcN4Cm9Bi074VpTOM)
 
 [Demo Video (CS 692)](https://www.youtube.com/watch?v=x2vqAKwfLoA&feature=youtu.be)
 
@@ -99,6 +97,8 @@ Our web application takes the word document uploaded by users and automatically 
 [Class Presentation 2](https://www.youtube.com/watch?v=KUl_17yGOe8&feature=youtu.be)
 
 [Class Presentation 3](https://www.youtube.com/watch?v=4pkwB46aaIw&feature=youtu.be)
+
+[Class Presentation 4](https://www.youtube.com/watch?v=ar31Oiwl26Y&feature=youtu.be)
 
 ### Communication:
 * Gmail
